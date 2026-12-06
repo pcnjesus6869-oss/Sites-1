@@ -1,5 +1,11 @@
 # Regras de endereço do Netlify (uma por linha: origem  destino  código)
 
+# Domínio da loja: o endereço principal abre o catálogo (vale só no domínio novo;
+# paulonapojesus.netlify.app continua mostrando o site principal).
+# Para abrir a vitrine no lugar, troque /catalogo/ por /vitrine/ nas duas linhas.
+https://criarecolchoes.com.br/       /catalogo/   302!
+https://www.criarecolchoes.com.br/   /catalogo/   302!
+
 # QR Code da fachada. Para mudar para onde ele leva, troque só o destino desta linha.
 # 302 = temporário: o celular não memoriza o destino, então a troca vale na hora.
 /qr          /vitrine/   302
